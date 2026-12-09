@@ -1,20 +1,20 @@
 {
-  "name": "pydoe3",
-  "package": "pyDOE3",
-  "version": "1.0.0",
-  "title": "مكتبة pydoe3 — مكتبة pyDOE3 للغة APL للغة APL",
-  "description": "مكتبة pyDOE3 للغة APL. كلمات عربية للغة APL تلف حزمة pyDOE3.",
-  "entry": "pydoe3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyDOE3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydoe3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydoe3"
+ "name": "pydoe3",
+ "package": "pyDOE3",
+ "version": "1.0.0",
+ "title": "مكتبة pydoe3 للغة APL",
+ "description": "مكتبة pyDOE3 للغة APL. كلمات عربية للغة APL تلف حزمة pyDOE3.",
+ "entry": "pydoe3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyDOE3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydoe3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydoe3"
 }
