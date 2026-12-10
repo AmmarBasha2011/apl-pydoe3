@@ -3,7 +3,7 @@
  "package": "pyDOE3",
  "version": "1.0.0",
  "title": "مكتبة pydoe3 للغة APL",
- "description": "مكتبة pyDOE3 للغة APL. كلمات عربية للغة APL تلف حزمة pyDOE3.",
+ "description": "تصميم التجارب وتحليلها بأسماء عربية: خطط بوكس-بينكن والتركيب.",
  "entry": "pydoe3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
