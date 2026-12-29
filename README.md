@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pydoe3 للغة APL
 
 مكتبة pyDOE3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyDOE3`.
